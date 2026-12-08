@@ -22,6 +22,8 @@ Installed PuTTY tools on the Ubuntu host and verified UART connection settings (
 Red wire: 5V | Black wire: GND | White wire: RXD | Green wire: TXD | Yellow / Brown wire: RTS | Blue wire: CTS
 ```
 
+![Raspberry Pi 4 USB-UART serial connection](02-uboot/Raspberry_pi_UART_connetion.jpg)
+
 ```bash
 sudo add-apt-repository universe
 sudo apt update
