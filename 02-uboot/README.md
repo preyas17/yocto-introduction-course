@@ -145,6 +145,8 @@ git clone --depth=1 --single-branch --branch master https://github.com/raspberry
 
 ## Boot Log (`bootlog.txt`)
 
+![PuTTY serial output on /dev/ttyUSB0 showing U-Boot 2024.10 prompt](bootlog.png)
+
 ```text
 U-Boot 2024.10 (Dec 08 2026 - 20:26:21 +0530)
 
