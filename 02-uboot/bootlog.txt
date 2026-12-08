@@ -1,0 +1,43 @@
+U-Boot 2024.10 (Dec 08 2026 - 20:26:21 +0530)
+
+DRAM:  948 MiB (effective 3.9 GiB)
+RPI 4 Model B (0xc03111)
+Core:  177 devices, 17 uclasses, devicetree: board
+MMC:   mmc@7e300000: 0, mmc@7e340000: 1
+Loading Environment from FAT... Card did not respond to voltage select! : -110
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+Bus usb@7e980000: USB DWC2
+Bus xhci_pci: Register 5000420 NbrPorts 5
+Starting the controller
+USB XHCI 1.00
+scanning bus usb@7e980000 for devices... 1 USB Device(s) found
+scanning bus xhci_pci for devices... 2 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot:  0 
+Card did not respond to voltage select! : -110
+No EFI system partition
+No EFI system partition
+Failed to persist EFI variables
+No EFI system partition
+Failed to persist EFI variables
+No EFI system partition
+Failed to persist EFI variables
+** Booting bootflow '<NULL>' with efi_mgr
+Loading Boot0000 'mmc 1' failed
+EFI boot manager: Cannot load any image
+Boot failed (err=-14)
+Card did not respond to voltage select! : -110
+ethernet@7d580000 Waiting for PHY auto negotiation to complete......... TIMEOUT !
+bcmgenet: PHY startup failed: -110
+ethernet@7d580000 Waiting for PHY auto negotiation to complete......... TIMEOUT !
+bcmgenet: PHY startup failed: -110
+U-Boot> 
+
+
